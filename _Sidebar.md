@@ -2,4 +2,4 @@
 * [[Installation]]
 
 **Examples**
-* [[Hardware Messages Monitoring]]
+* [[MemoryDevice-example]]
