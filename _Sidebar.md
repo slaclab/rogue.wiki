@@ -2,4 +2,4 @@
 * [[Installation]]
 
 **Examples**
-* [[MemoryDevice-example]]
+* [MemoryDevice](#MemoryDevice-example)
