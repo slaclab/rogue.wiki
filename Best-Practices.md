@@ -17,7 +17,7 @@ Try to write Device classes that map directly to firmware modules. This makes th
 The Python package to VHDL library mapping can get a little tricky since VHDL doesn't have the concept of sub-libraries. It is encouraged to create python sub-packages that track the directory structure where the VHDL resides.
 Example:
 ```
-python package: surf.axi.axi-lite <-> vhdl directory: surf/axi/axi-lite
+python package: surf.axi.axi_lite <-> vhdl directory: surf/axi/axi-lite
 ```
 The guiding principle behind all of this is that it should be easy to determine sofware/firmware mapping based on how things are named. There may be cases when it makes sense to deviate from this. When this happens, be sure to document in the Python code which firmware modules are being mapped.
 
